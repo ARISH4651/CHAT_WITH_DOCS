@@ -56,7 +56,7 @@ class ResultScreen extends StatelessWidget {
                       const SizedBox(height: 16),
                       LinearProgressIndicator(
                         value: atsResult.totalScore / 100,
-                        backgroundColor: Colors.white.withOpacity(0.3),
+                        backgroundColor: Colors.white.withValues(alpha: 0.3),
                         valueColor: const AlwaysStoppedAnimation<Color>(Colors.white),
                         minHeight: 8,
                       ),
@@ -157,7 +157,7 @@ class ResultScreen extends StatelessWidget {
                 
                 ..._getRecommendations(parsedResume, atsResult.totalScore).map((rec) {
                   return Card(
-                    color: Colors.orange.shade900.withOpacity(0.3),
+                    color: Colors.orange.shade900.withValues(alpha: 0.3),
                     child: Padding(
                       padding: const EdgeInsets.all(16.0),
                       child: Row(

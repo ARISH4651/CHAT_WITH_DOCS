@@ -15,7 +15,6 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
   bool _showInfo = false;
   bool _showProfileMenu = false;
   final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
-  final LayerLink _layerLink = LayerLink();
   OverlayEntry? _overlayEntry;
 
   @override
@@ -69,18 +68,18 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     decoration: BoxDecoration(
                       gradient: LinearGradient(
                         colors: [
-                          Colors.white.withOpacity(0.12),
-                          Colors.white.withOpacity(0.08),
+                          Colors.white.withValues(alpha: 0.12),
+                          Colors.white.withValues(alpha: 0.08),
                         ],
                       ),
                       borderRadius: BorderRadius.circular(18),
                       border: Border.all(
-                        color: Colors.white.withOpacity(0.15),
+                        color: Colors.white.withValues(alpha: 0.15),
                         width: 1,
                       ),
                       boxShadow: [
                         BoxShadow(
-                          color: Colors.black.withOpacity(0.5),
+                          color: Colors.black.withValues(alpha: 0.5),
                           blurRadius: 24,
                           spreadRadius: 0,
                           offset: const Offset(0, 8),
@@ -224,30 +223,30 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                         decoration: BoxDecoration(
                           gradient: LinearGradient(
                             colors: [
-                              const Color(0xFFA463F2).withOpacity(0.18),
-                              const Color(0xFF7B2FF7).withOpacity(0.12),
+                              const Color(0xFFA463F2).withValues(alpha: 0.18),
+                              const Color(0xFF7B2FF7).withValues(alpha: 0.12),
                             ],
                           ),
                           borderRadius: BorderRadius.circular(20),
                           border: Border.all(
-                            color: const Color(0xFFA463F2).withOpacity(0.35),
+                            color: const Color(0xFFA463F2).withValues(alpha: 0.35),
                             width: 2,
                           ),
                           boxShadow: [
                             BoxShadow(
-                              color: const Color(0xFFA463F2).withOpacity(0.20),
+                              color: const Color(0xFFA463F2).withValues(alpha: 0.20),
                               blurRadius: 24,
                               spreadRadius: 2,
                               offset: const Offset(0, 4),
                             ),
                             BoxShadow(
-                              color: const Color(0xFFA463F2).withOpacity(0.12),
+                              color: const Color(0xFFA463F2).withValues(alpha: 0.12),
                               blurRadius: 40,
                               spreadRadius: 0,
                               offset: const Offset(0, 8),
                             ),
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.2),
+                              color: Colors.black.withValues(alpha: 0.2),
                               blurRadius: 12,
                               spreadRadius: -3,
                               offset: const Offset(0, 2),
@@ -269,30 +268,30 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                         decoration: BoxDecoration(
                           gradient: LinearGradient(
                             colors: [
-                              const Color(0xFF2196F3).withOpacity(0.18),
-                              const Color(0xFF1976D2).withOpacity(0.12),
+                              const Color(0xFF2196F3).withValues(alpha: 0.18),
+                              const Color(0xFF1976D2).withValues(alpha: 0.12),
                             ],
                           ),
                           borderRadius: BorderRadius.circular(20),
                           border: Border.all(
-                            color: const Color(0xFF2196F3).withOpacity(0.35),
+                            color: const Color(0xFF2196F3).withValues(alpha: 0.35),
                             width: 2,
                           ),
                           boxShadow: [
                             BoxShadow(
-                              color: const Color(0xFF2196F3).withOpacity(0.20),
+                              color: const Color(0xFF2196F3).withValues(alpha: 0.20),
                               blurRadius: 24,
                               spreadRadius: 2,
                               offset: const Offset(0, 4),
                             ),
                             BoxShadow(
-                              color: const Color(0xFF2196F3).withOpacity(0.12),
+                              color: const Color(0xFF2196F3).withValues(alpha: 0.12),
                               blurRadius: 40,
                               spreadRadius: 0,
                               offset: const Offset(0, 8),
                             ),
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.2),
+                              color: Colors.black.withValues(alpha: 0.2),
                               blurRadius: 12,
                               spreadRadius: -3,
                               offset: const Offset(0, 2),
@@ -314,30 +313,30 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                         decoration: BoxDecoration(
                           gradient: LinearGradient(
                             colors: [
-                              const Color(0xFF00F5A0).withOpacity(0.18),
-                              const Color(0xFF00C98D).withOpacity(0.12),
+                              const Color(0xFF00F5A0).withValues(alpha: 0.18),
+                              const Color(0xFF00C98D).withValues(alpha: 0.12),
                             ],
                           ),
                           borderRadius: BorderRadius.circular(20),
                           border: Border.all(
-                            color: const Color(0xFF00F5A0).withOpacity(0.35),
+                            color: const Color(0xFF00F5A0).withValues(alpha: 0.35),
                             width: 2,
                           ),
                           boxShadow: [
                             BoxShadow(
-                              color: const Color(0xFF00F5A0).withOpacity(0.20),
+                              color: const Color(0xFF00F5A0).withValues(alpha: 0.20),
                               blurRadius: 24,
                               spreadRadius: 2,
                               offset: const Offset(0, 4),
                             ),
                             BoxShadow(
-                              color: const Color(0xFF00F5A0).withOpacity(0.12),
+                              color: const Color(0xFF00F5A0).withValues(alpha: 0.12),
                               blurRadius: 40,
                               spreadRadius: 0,
                               offset: const Offset(0, 8),
                             ),
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.2),
+                              color: Colors.black.withValues(alpha: 0.2),
                               blurRadius: 12,
                               spreadRadius: -3,
                               offset: const Offset(0, 2),
@@ -364,30 +363,30 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     decoration: BoxDecoration(
                       gradient: LinearGradient(
                         colors: [
-                          const Color(0xFFFF6EC7).withOpacity(0.18),
-                          const Color(0xFFE91E63).withOpacity(0.12),
+                          const Color(0xFFFF6EC7).withValues(alpha: 0.18),
+                          const Color(0xFFE91E63).withValues(alpha: 0.12),
                         ],
                       ),
                       borderRadius: BorderRadius.circular(20),
                       border: Border.all(
-                        color: const Color(0xFFFF6EC7).withOpacity(0.35),
+                        color: const Color(0xFFFF6EC7).withValues(alpha: 0.35),
                         width: 2,
                       ),
                       boxShadow: [
                         BoxShadow(
-                          color: const Color(0xFFFF6EC7).withOpacity(0.20),
+                          color: const Color(0xFFFF6EC7).withValues(alpha: 0.20),
                           blurRadius: 24,
                           spreadRadius: 2,
                           offset: const Offset(0, 4),
                         ),
                         BoxShadow(
-                          color: const Color(0xFFFF6EC7).withOpacity(0.12),
+                          color: const Color(0xFFFF6EC7).withValues(alpha: 0.12),
                           blurRadius: 40,
                           spreadRadius: 0,
                           offset: const Offset(0, 8),
                         ),
                         BoxShadow(
-                          color: Colors.black.withOpacity(0.2),
+                          color: Colors.black.withValues(alpha: 0.2),
                           blurRadius: 12,
                           spreadRadius: -3,
                           offset: const Offset(0, 2),
@@ -480,19 +479,19 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                 borderRadius: BorderRadius.circular(16),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: const Color(0xFF7B2FF7).withOpacity(0.55),
+                                    color: const Color(0xFF7B2FF7).withValues(alpha: 0.55),
                                     blurRadius: 24,
                                     spreadRadius: 0,
                                     offset: const Offset(0, 4),
                                   ),
                                   BoxShadow(
-                                    color: const Color(0xFFA463F2).withOpacity(0.35),
+                                    color: const Color(0xFFA463F2).withValues(alpha: 0.35),
                                     blurRadius: 40,
                                     spreadRadius: -5,
                                     offset: const Offset(0, 8),
                                   ),
                                   BoxShadow(
-                                    color: Colors.black.withOpacity(0.2),
+                                    color: Colors.black.withValues(alpha: 0.2),
                                     blurRadius: 6,
                                     spreadRadius: -3,
                                     offset: const Offset(0, 0),
@@ -546,21 +545,21 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                               height: 185,
                               padding: const EdgeInsets.all(20),
                               decoration: BoxDecoration(
-                                color: Colors.white.withOpacity(0.04),
+                                color: Colors.white.withValues(alpha: 0.04),
                                 borderRadius: BorderRadius.circular(24),
                                 border: Border.all(
-                                  color: Colors.white.withOpacity(0.06),
+                                  color: Colors.white.withValues(alpha: 0.06),
                                   width: 1,
                                 ),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: Colors.black.withOpacity(0.4),
+                                    color: Colors.black.withValues(alpha: 0.4),
                                     blurRadius: 20,
                                     spreadRadius: 0,
                                     offset: const Offset(0, 8),
                                   ),
                                   BoxShadow(
-                                    color: Colors.white.withOpacity(0.03),
+                                    color: Colors.white.withValues(alpha: 0.03),
                                     blurRadius: 8,
                                     spreadRadius: -4,
                                     offset: const Offset(0, 0),
@@ -595,19 +594,19 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                 borderRadius: BorderRadius.circular(16),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: const Color(0xFF00F5A0).withOpacity(0.55),
+                                    color: const Color(0xFF00F5A0).withValues(alpha: 0.55),
                                     blurRadius: 24,
                                     spreadRadius: 0,
                                     offset: const Offset(0, 4),
                                   ),
                                   BoxShadow(
-                                    color: const Color(0xFF00C98D).withOpacity(0.35),
+                                    color: const Color(0xFF00C98D).withValues(alpha: 0.35),
                                     blurRadius: 40,
                                     spreadRadius: -5,
                                     offset: const Offset(0, 8),
                                   ),
                                   BoxShadow(
-                                    color: Colors.black.withOpacity(0.2),
+                                    color: Colors.black.withValues(alpha: 0.2),
                                     blurRadius: 6,
                                     spreadRadius: -3,
                                     offset: const Offset(0, 0),
@@ -664,7 +663,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     });
                   },
                   child: Container(
-                    color: Colors.black.withOpacity(0.8),
+                    color: Colors.black.withValues(alpha: 0.8),
                     child: Center(
                       child: Container(
                         margin: const EdgeInsets.all(20),
@@ -673,7 +672,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                           color: const Color(0xFF1E1E1E),
                           borderRadius: BorderRadius.circular(20),
                           border: Border.all(
-                            color: Colors.white.withOpacity(0.1),
+                            color: Colors.white.withValues(alpha: 0.1),
                             width: 1,
                           ),
                         ),
@@ -705,7 +704,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                               style: AppTextStyles.subtitle2,
                             ),
                             const SizedBox(height: 12),
-                            Text(
+                            const Text(
                               'It analyzes your resume 📄 using NLP, finds skill gaps 💔, and gives personalized course, project, and certification suggestions 🎓.',
                               style: TextStyle(
                                 color: Colors.white70,
@@ -713,8 +712,8 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                                 height: 1.5,
                               ),
                             ),
-                            SizedBox(height: 12),
-                            Text(
+                            const SizedBox(height: 12),
+                            const Text(
                               'Get your ATS score instantly ⭐\nand upgrade your profile for top job opportunities! 💪',
                               style: TextStyle(
                                 color: Colors.white70,
@@ -731,29 +730,6 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
               ),
           ],
         ),
-      ),
-    );
-  }
-  
-  Widget _buildIconButton({
-    required IconData icon,
-    required Color color,
-    required double size,
-  }) {
-    return Container(
-      padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        color: color.withOpacity(0.2),
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(
-          color: color.withOpacity(0.3),
-          width: 1,
-        ),
-      ),
-      child: Icon(
-        icon,
-        color: color,
-        size: size,
       ),
     );
   }
@@ -851,18 +827,18 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
       decoration: BoxDecoration(
         gradient: LinearGradient(
           colors: [
-            Colors.white.withOpacity(0.08),
-            Colors.white.withOpacity(0.04),
+            Colors.white.withValues(alpha: 0.08),
+            Colors.white.withValues(alpha: 0.04),
           ],
         ),
         borderRadius: BorderRadius.circular(16),
         border: Border.all(
-          color: Colors.white.withOpacity(0.12),
+          color: Colors.white.withValues(alpha: 0.12),
           width: 1,
         ),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.2),
+            color: Colors.black.withValues(alpha: 0.2),
             blurRadius: 12,
             offset: const Offset(0, 4),
           ),
@@ -891,7 +867,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                     shape: BoxShape.circle,
                     boxShadow: [
                       BoxShadow(
-                        color: const Color(0xFFA463F2).withOpacity(0.4),
+                        color: const Color(0xFFA463F2).withValues(alpha: 0.4),
                         blurRadius: 12,
                         spreadRadius: 0,
                       ),
@@ -917,7 +893,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                       Text(
                         'Job Seeker',
                         style: AppTextStyles.caption.copyWith(
-                          color: Colors.white.withOpacity(0.5),
+                          color: Colors.white.withValues(alpha: 0.5),
                         ),
                       ),
                     ],
@@ -929,7 +905,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                   duration: const Duration(milliseconds: 200),
                   child: Icon(
                     Icons.keyboard_arrow_up,
-                    color: Colors.white.withOpacity(0.6),
+                    color: Colors.white.withValues(alpha: 0.6),
                     size: 20,
                   ),
                 ),
@@ -960,7 +936,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                 icon,
                 color: isLogout
                     ? const Color(0xFFFF6B6B)
-                    : Colors.white.withOpacity(0.8),
+                    : Colors.white.withValues(alpha: 0.8),
                 size: 20,
               ),
               const SizedBox(width: 12),
@@ -975,73 +951,6 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                   letterSpacing: 0.2,
                 ),
               ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _FeatureCard extends StatelessWidget {
-  final IconData icon;
-  final String title;
-  final String description;
-  final List<String> features;
-  final Color color;
-  final VoidCallback onTap;
-
-  const _FeatureCard({
-    required this.icon,
-    required this.title,
-    required this.description,
-    required this.features,
-    required this.color,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(12),
-        child: Padding(
-          padding: const EdgeInsets.all(20.0),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Icon(icon, color: color, size: 32),
-                  const SizedBox(width: 12),
-                  Text(
-                    title,
-                    style: Theme.of(context).textTheme.titleLarge,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 16),
-              Text(
-                description,
-                style: Theme.of(context).textTheme.bodyMedium,
-              ),
-              const SizedBox(height: 12),
-              ...features.map((feature) => Padding(
-                padding: const EdgeInsets.only(bottom: 8.0),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('• ', style: TextStyle(color: color)),
-                    Expanded(
-                      child: Text(
-                        feature,
-                        style: Theme.of(context).textTheme.bodySmall,
-                      ),
-                    ),
-                  ],
-                ),
-              )),
             ],
           ),
         ),

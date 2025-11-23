@@ -1,4 +1,4 @@
-# Fix for ChromaDB Version Incompatibility
+<!--# Fix for ChromaDB Version Incompatibility
 
 ## Quick Fix - Delete and Recreate Vector Database
 

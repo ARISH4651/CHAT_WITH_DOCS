@@ -178,19 +178,19 @@ class _AnalyzeScreenState extends ConsumerState<AnalyzeScreen> {
                   borderRadius: BorderRadius.circular(16),
                   boxShadow: [
                     BoxShadow(
-                      color: const Color(0xFF7B2FF7).withOpacity(0.55),
+                      color: const Color(0xFF7B2FF7).withValues(alpha: 0.55),
                       blurRadius: 24,
                       spreadRadius: 0,
                       offset: const Offset(0, 4),
                     ),
                     BoxShadow(
-                      color: const Color(0xFFA463F2).withOpacity(0.35),
+                      color: const Color(0xFFA463F2).withValues(alpha: 0.35),
                       blurRadius: 40,
                       spreadRadius: -5,
                       offset: const Offset(0, 8),
                     ),
                     BoxShadow(
-                      color: Colors.black.withOpacity(0.2),
+                      color: Colors.black.withValues(alpha: 0.2),
                       blurRadius: 6,
                       spreadRadius: -3,
                       offset: const Offset(0, 0),

@@ -12,7 +12,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from resume_parser import ResumeParser
 from ats_scorer import ATSScorer
-from rag_utility import answer_question
+from rag_utility_firebase import answer_question
 
 # Load Firebase credentials from secrets.toml
 def load_firebase_credentials():

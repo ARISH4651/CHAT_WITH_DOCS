@@ -104,7 +104,7 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
               gradient: LinearGradient(
                 colors: [
                   Colors.transparent,
-                  Colors.white.withOpacity(0.1),
+                  Colors.white.withValues(alpha: 0.1),
                   Colors.transparent,
                 ],
               ),
@@ -149,14 +149,14 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
                     colors: [
-                      const Color(0xFF00F5A0).withOpacity(0.2),
-                      const Color(0xFF00C98D).withOpacity(0.1),
+                      const Color(0xFF00F5A0).withValues(alpha: 0.2),
+                      const Color(0xFF00C98D).withValues(alpha: 0.1),
                     ],
                   ),
                   borderRadius: BorderRadius.circular(24),
                   boxShadow: [
                     BoxShadow(
-                      color: const Color(0xFF00F5A0).withOpacity(0.3),
+                      color: const Color(0xFF00F5A0).withValues(alpha: 0.3),
                       blurRadius: 20,
                       spreadRadius: 0,
                     ),
@@ -187,7 +187,7 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                 style: TextStyle(
                   fontSize: 15,
                   fontWeight: FontWeight.w400,
-                  color: Colors.white.withOpacity(0.6),
+                  color: Colors.white.withValues(alpha: 0.6),
                   height: 1.5,
                 ),
                 textAlign: TextAlign.center,
@@ -204,17 +204,17 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                       borderRadius: BorderRadius.circular(20),
                       gradient: LinearGradient(
                         colors: [
-                          Colors.white.withOpacity(0.05),
-                          Colors.white.withOpacity(0.02),
+                          Colors.white.withValues(alpha: 0.05),
+                          Colors.white.withValues(alpha: 0.02),
                         ],
                       ),
                       border: Border.all(
-                        color: Colors.white.withOpacity(0.08),
+                        color: Colors.white.withValues(alpha: 0.08),
                         width: 1,
                       ),
                       boxShadow: [
                         BoxShadow(
-                          color: Colors.black.withOpacity(0.3),
+                          color: Colors.black.withValues(alpha: 0.3),
                           blurRadius: 16,
                           offset: const Offset(0, 4),
                         ),
@@ -245,7 +245,7 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                                   borderRadius: BorderRadius.circular(10),
                                   boxShadow: [
                                     BoxShadow(
-                                      color: const Color(0xFF00F5A0).withOpacity(0.3),
+                                      color: const Color(0xFF00F5A0).withValues(alpha: 0.3),
                                       blurRadius: 8,
                                       spreadRadius: 0,
                                     ),
@@ -279,7 +279,7 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                               Icon(
                                 Icons.arrow_forward_ios_rounded,
                                 size: 16,
-                                color: Colors.white.withOpacity(0.4),
+                                color: Colors.white.withValues(alpha: 0.4),
                               ),
                             ],
                           ),
@@ -339,8 +339,8 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                 )
               : LinearGradient(
                   colors: [
-                    Colors.white.withOpacity(0.06),
-                    Colors.white.withOpacity(0.03),
+                    Colors.white.withValues(alpha: 0.06),
+                    Colors.white.withValues(alpha: 0.03),
                   ],
                 ),
           borderRadius: BorderRadius.only(
@@ -352,14 +352,14 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
           border: Border.all(
             color: message.isUser
                 ? Colors.transparent
-                : Colors.white.withOpacity(0.08),
+                : Colors.white.withValues(alpha: 0.08),
             width: 1,
           ),
           boxShadow: [
             BoxShadow(
               color: message.isUser
-                  ? const Color(0xFF00F5A0).withOpacity(0.25)
-                  : Colors.black.withOpacity(0.3),
+                  ? const Color(0xFF00F5A0).withValues(alpha: 0.25)
+                  : Colors.black.withValues(alpha: 0.3),
               blurRadius: message.isUser ? 16 : 12,
               spreadRadius: 0,
               offset: const Offset(0, 4),
@@ -378,8 +378,8 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                   ),
                   decoration: BoxDecoration(
                     color: message.isUser
-                        ? Colors.black.withOpacity(0.2)
-                        : Colors.white.withOpacity(0.08),
+                        ? Colors.black.withValues(alpha: 0.2)
+                        : Colors.white.withValues(alpha: 0.08),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Text(
@@ -422,8 +422,8 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
         decoration: BoxDecoration(
           gradient: LinearGradient(
             colors: [
-              Colors.white.withOpacity(0.06),
-              Colors.white.withOpacity(0.03),
+              Colors.white.withValues(alpha: 0.06),
+              Colors.white.withValues(alpha: 0.03),
             ],
           ),
           borderRadius: const BorderRadius.only(
@@ -433,12 +433,12 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
             bottomRight: Radius.circular(20),
           ),
           border: Border.all(
-            color: Colors.white.withOpacity(0.08),
+            color: Colors.white.withValues(alpha: 0.08),
             width: 1,
           ),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(0.3),
+              color: Colors.black.withValues(alpha: 0.3),
               blurRadius: 12,
               offset: const Offset(0, 4),
             ),
@@ -461,7 +461,7 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
             Text(
               'AI is thinking...',
               style: TextStyle(
-                color: Colors.white.withOpacity(0.6),
+                color: Colors.white.withValues(alpha: 0.6),
                 fontSize: 14,
                 fontWeight: FontWeight.w500,
               ),
@@ -480,13 +480,13 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
           colors: [
-            const Color(0xFF1A1A1A).withOpacity(0.95),
+            const Color(0xFF1A1A1A).withValues(alpha: 0.95),
             const Color(0xFF0A0A0A),
           ],
         ),
         border: Border(
           top: BorderSide(
-            color: Colors.white.withOpacity(0.08),
+            color: Colors.white.withValues(alpha: 0.08),
             width: 1,
           ),
         ),
@@ -496,10 +496,10 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
           Expanded(
             child: Container(
               decoration: BoxDecoration(
-                color: Colors.white.withOpacity(0.05),
+                color: Colors.white.withValues(alpha: 0.05),
                 borderRadius: BorderRadius.circular(24),
                 border: Border.all(
-                  color: Colors.white.withOpacity(0.08),
+                  color: Colors.white.withValues(alpha: 0.08),
                   width: 1,
                 ),
               ),
@@ -512,7 +512,7 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
                 decoration: InputDecoration(
                   hintText: 'Ask anything...',
                   hintStyle: TextStyle(
-                    color: Colors.white.withOpacity(0.4),
+                    color: Colors.white.withValues(alpha: 0.4),
                     fontSize: 15,
                   ),
                   border: InputBorder.none,
@@ -539,7 +539,7 @@ class _GuideScreenState extends ConsumerState<GuideScreen> {
               borderRadius: BorderRadius.circular(24),
               boxShadow: [
                 BoxShadow(
-                  color: const Color(0xFF00F5A0).withOpacity(0.4),
+                  color: const Color(0xFF00F5A0).withValues(alpha: 0.4),
                   blurRadius: 16,
                   spreadRadius: 0,
                   offset: const Offset(0, 4),

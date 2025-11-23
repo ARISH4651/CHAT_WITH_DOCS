@@ -8,3 +8,6 @@ langchain-chroma==0.2.1
 chromadb
 langchain-groq==0.2.3
 streamlit==1.41.1
+firebase-admin==6.5.0
+numpy==1.26.4
+toml==0.10.2

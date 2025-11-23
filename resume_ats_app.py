@@ -2,7 +2,7 @@ import os
 import streamlit as st
 from resume_parser import ResumeParser
 from ats_scorer import ATSScorer
-from rag_utility import answer_question
+from rag_utility_firebase import answer_question
 import tempfile
 
 # Set working directory
